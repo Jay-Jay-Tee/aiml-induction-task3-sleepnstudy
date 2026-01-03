@@ -1,4 +1,5 @@
 Sleep & Study: Impact of Sleep Habits on Academic Performance
+
 GDSC AI/ML Inductions - Beginner Task
 
 📌 Problem Statement
@@ -68,7 +69,7 @@ This analysis suggests that while sleep habits are associated with academic perf
 
 🛠️ Technologies Used
 
-Python
-Pandas, NumPy
-Matplotlib, Seaborn
+Python,
+Pandas, NumPy,
+Matplotlib, Seaborn,
 Scikit-learn
